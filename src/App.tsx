@@ -7,7 +7,7 @@ import DxFormMUIEditors from './DX-Form-with-MUI-editors';
 // import '@fontsource/roboto/400.css';
 // import '@fontsource/roboto/500.css';
 // import '@fontsource/roboto/700.css';
-import 'devextreme/dist/css/dx.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 
 import './App.css'
 
